@@ -1,0 +1,486 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8f5fc;
+    color: #352b43;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* LOGIN */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #e8dafa, #f9e0ed);
+}
+
+.login-box {
+    background: white;
+    padding: 40px;
+    width: 380px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 35px #8c6bc533;
+}
+
+.login-box h1 {
+    color: #8b63bd;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    margin: 15px 0;
+    color: #888;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #e4d8ef;
+    border-radius: 10px;
+    outline: none;
+}
+
+.login-box button {
+    width: 100%;
+    padding: 13px;
+    background: #986fc5;
+    color: white;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.login-box a {
+    color: #986fc5;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* MAIN LAYOUT */
+
+#mainApp {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 245px;
+    background: white;
+    padding: 25px 15px;
+    box-shadow: 2px 0 15px #00000008;
+}
+
+.sidebar h2 {
+    color: #986fc5;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.sidebar nav button {
+    display: block;
+    width: 100%;
+    text-align: left;
+    padding: 14px;
+    margin-bottom: 8px;
+    background: transparent;
+    color: #6b6078;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.sidebar nav button:hover {
+    background: #eee5f8;
+    color: #8058ad;
+}
+
+/* CONTENT */
+
+.content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    margin-top: 8px;
+    font-size: 27px;
+}
+
+#currentDate {
+    color: #9a8ca8;
+    font-size: 13px;
+}
+
+.profile-icon {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: #f1e4f8;
+    border-radius: 50%;
+    font-size: 22px;
+}
+
+/* WELCOME */
+
+.welcome-card {
+    background: linear-gradient(110deg, #e9dafa, #f8dfea);
+    padding: 35px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.welcome-card h2 {
+    color: #624879;
+    margin-bottom: 12px;
+}
+
+.welcome-card p {
+    color: #83718f;
+}
+
+/* STATS */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.stat-card h3 {
+    font-size: 13px;
+    color: #95879f;
+}
+
+.stat-card h1 {
+    margin-top: 12px;
+    color: #916bb8;
+}
+
+/* CARDS */
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 20px #00000008;
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #59466e;
+}
+
+/* FORMS */
+
+.task-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.task-form input,
+.task-form select {
+    flex: 1;
+    min-width: 130px;
+    padding: 12px;
+    border: 1px solid #e5dcec;
+    border-radius: 9px;
+    outline: none;
+}
+
+.task-form button,
+.card > button {
+    background: #916bb8;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 9px;
+}
+
+/* TASKS */
+
+.task-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: #faf7fd;
+    padding: 14px;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.task-item.completed .task-title {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.task-title {
+    font-weight: 600;
+    flex: 1;
+}
+
+.task-meta {
+    color: #9689a0;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.task-item button {
+    padding: 8px 10px;
+    border-radius: 7px;
+    background: #eee5f8;
+    color: #77559b;
+}
+
+.task-item button.delete {
+    background: #fbe5e9;
+    color: #c15d73;
+}
+
+/* WEEKLY */
+
+.week-day {
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 10px;
+    background: #f8f3fc;
+}
+
+.week-day h3 {
+    color: #8d69b7;
+    margin-bottom: 8px;
+}
+
+/* CALENDAR */
+
+.calendar-controls {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.calendar-controls button {
+    padding: 10px 15px;
+    background: #eee5f8;
+    color: #8058ad;
+    border-radius: 8px;
+}
+
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 7px;
+}
+
+.calendar-cell {
+    padding: 15px 5px;
+    text-align: center;
+    background: #faf7fd;
+    border-radius: 8px;
+    min-height: 48px;
+    cursor: pointer;
+}
+
+.calendar-cell:hover,
+.calendar-cell.has-task {
+    background: #e9dcf6;
+    color: #8058ad;
+}
+
+.calendar-cell.today {
+    border: 2px solid #986fc5;
+}
+
+/* HABITS */
+
+.habit-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin: 10px 0;
+    background: #f7f2fb;
+    border-radius: 10px;
+}
+
+.habit-item button {
+    background: #986fc5;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+/* PROGRESS */
+
+.progress-bar {
+    height: 18px;
+    background: #eee5f8;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+#progressBar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #9c73c7, #e5a8ce);
+    transition: 0.4s;
+}
+
+/* PROFILE */
+
+.profile-details {
+    text-align: center;
+    padding: 25px;
+}
+
+.profile-details h1 {
+    font-size: 60px;
+}
+
+.profile-details p {
+    color: #93869d;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    color: #a397ad;
+    padding: 30px;
+    font-size: 12px;
+}
+
+/* DARK MODE */
+
+body.dark {
+    background: #201b29;
+    color: #f5effa;
+}
+
+body.dark .sidebar,
+body.dark .card,
+body.dark .stat-card,
+body.dark .task-item,
+body.dark .login-box {
+    background: #30283a;
+    color: #f5effa;
+}
+
+body.dark .card h2,
+body.dark .welcome-card h2 {
+    color: #eadcf8;
+}
+
+body.dark .sidebar nav button {
+    color: #e4d9ee;
+}
+
+body.dark .sidebar nav button:hover,
+body.dark .task-item,
+body.dark .habit-item,
+body.dark .week-day {
+    background: #41364d;
+}
+
+body.dark .task-form input,
+body.dark .task-form select,
+body.dark .login-box input {
+    background: #41364d;
+    color: white;
+    border-color: #554765;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+    .sidebar {
+        width: 190px;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    #mainApp {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+
+    .content {
+        padding: 15px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .welcome-card {
+        padding: 22px;
+    }
+
+    .task-item {
+        flex-wrap: wrap;
+    }
+
+    .login-box {
+        width: 90%;
+    }
+}
